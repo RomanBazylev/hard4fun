@@ -1,58 +1,6 @@
 {
   "videos": [
     {
-      "video_id": "0kLTfyHD1KY",
-      "title": "My printer started printing things I only THOUGHT about",
-      "topic": "tech_glitches",
-      "tags": [],
-      "uploaded_at": "2026-12-02T20:42:23.735250+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-12-09T10:04:45.177587+00:00"
-      }
-    },
-    {
-      "video_id": "DPcRB2UsRGg",
-      "title": "When your coffee pours upward instead of down",
-      "topic": "everyday_glitches",
-      "tags": [],
-      "uploaded_at": "2026-12-02T20:44:04.991587+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-12-09T10:04:45.177587+00:00"
-      }
-    },
-    {
-      "video_id": "4x-FqjUS2_8",
-      "title": "My microwave just cooked food BACKWARDS",
-      "topic": "everyday_glitches",
-      "tags": [],
-      "uploaded_at": "2026-12-02T20:46:10.780473+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-12-09T10:04:45.177587+00:00"
-      }
-    },
-    {
-      "video_id": "kIJ00dEDgaQ",
-      "title": "My voice came out in subtitles instead of sound",
-      "topic": "human_glitches",
-      "tags": [],
-      "uploaded_at": "2026-12-03T16:09:55.644016+00:00",
-      "stats": {
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "fetched_at": "2026-12-10T13:24:53.090742+00:00"
-      }
-    },
-    {
       "video_id": "SPejX8lN3M8",
       "title": "Fire is cold and ice is boiling help",
       "topic": "physics_glitches",
@@ -1934,7 +1882,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -1947,7 +1895,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -1960,7 +1908,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -1973,7 +1921,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -1986,7 +1934,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -1999,7 +1947,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2012,7 +1960,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2025,7 +1973,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2038,7 +1986,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2051,7 +1999,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2064,7 +2012,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2077,7 +2025,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2090,7 +2038,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2103,7 +2051,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2116,7 +2064,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2129,7 +2077,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2142,7 +2090,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2155,7 +2103,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2168,7 +2116,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2181,7 +2129,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2194,7 +2142,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2207,7 +2155,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2220,7 +2168,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2233,7 +2181,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2246,7 +2194,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2259,7 +2207,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2272,7 +2220,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2285,7 +2233,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2298,7 +2246,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2311,7 +2259,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2324,7 +2272,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2337,7 +2285,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2350,7 +2298,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2363,7 +2311,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2376,7 +2324,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2389,7 +2337,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2402,7 +2350,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2415,7 +2363,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2428,7 +2376,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2441,7 +2389,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2454,7 +2402,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2467,7 +2415,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2480,7 +2428,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2493,7 +2441,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2506,7 +2454,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2519,7 +2467,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2532,7 +2480,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2545,7 +2493,7 @@
         "views": 0,
         "likes": 0,
         "comments": 0,
-        "fetched_at": "2026-12-29T06:13:11.915196+00:00"
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
       }
     },
     {
@@ -2554,7 +2502,12 @@
       "topic": "nature_glitches",
       "tags": [],
       "uploaded_at": "2026-12-29T06:15:01.472289+00:00",
-      "stats": null
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
+      }
     },
     {
       "video_id": "mnbdsfuqmMc",
@@ -2562,7 +2515,12 @@
       "topic": "everyday_glitches",
       "tags": [],
       "uploaded_at": "2026-12-29T06:16:58.980802+00:00",
-      "stats": null
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
+      }
     },
     {
       "video_id": "UmDVxNvZuH0",
@@ -2570,7 +2528,12 @@
       "topic": "everyday_glitches",
       "tags": [],
       "uploaded_at": "2026-12-29T06:18:45.639081+00:00",
-      "stats": null
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
+      }
     },
     {
       "video_id": "K4agtnBCGpY",
@@ -2578,6 +2541,43 @@
       "topic": "tech_glitches",
       "tags": [],
       "uploaded_at": "2026-12-29T06:19:52.459599+00:00",
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "fetched_at": "2026-12-29T20:59:30.849965+00:00"
+      }
+    },
+    {
+      "video_id": "vNJuhQUBerE",
+      "title": "Birds buffering mid-flight like a bad stream",
+      "topic": "nature_glitches",
+      "tags": [],
+      "uploaded_at": "2026-12-29T21:02:12.282499+00:00",
+      "stats": null
+    },
+    {
+      "video_id": "TfSE098u6xM",
+      "title": "Autocorrect is finishing my sentences in real life",
+      "topic": "everyday_glitches",
+      "tags": [],
+      "uploaded_at": "2026-12-29T21:04:12.174025+00:00",
+      "stats": null
+    },
+    {
+      "video_id": "eL9A9NM1HYg",
+      "title": "The sky had a loading bar for 20 seconds",
+      "topic": "cosmic_glitches",
+      "tags": [],
+      "uploaded_at": "2026-12-29T21:06:31.564239+00:00",
+      "stats": null
+    },
+    {
+      "video_id": "ZqsdWT7guxQ",
+      "title": "Met my clone at the grocery store",
+      "topic": "human_glitches",
+      "tags": [],
+      "uploaded_at": "2026-12-29T21:10:09.239951+00:00",
       "stats": null
     }
   ]
